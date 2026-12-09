@@ -1,20 +1,20 @@
 {
-  "name": "transparent_background",
-  "package": "transparent-background",
-  "version": "1.0.0",
-  "title": "مكتبة transparent_background — مكتبة transparent_background للغة APL للغة APL",
-  "description": "مكتبة transparent_background للغة APL. كلمات عربية للغة APL تلف حزمة transparent_background.",
-  "entry": "transparent_background_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "transparent-background"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "transparent_background"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-transparent_background"
+ "name": "transparent_background",
+ "package": "transparent-background",
+ "version": "1.0.0",
+ "title": "مكتبة transparent_background للغة APL",
+ "description": "مكتبة transparent_background للغة APL. كلمات عربية للغة APL تلف حزمة transparent_background.",
+ "entry": "transparent_background_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "transparent-background"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "transparent_background"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-transparent_background"
 }
